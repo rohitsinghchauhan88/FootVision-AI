@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Generated outputs & large media
+outputs/*
+!outputs/.gitkeep
+sample_videos/*.mp4
+sample_videos/*.avi
+sample_videos/*.mov
+sample_videos/*.mkv
+!sample_videos/.gitkeep
+
+# IDE
+.vscode/
+.idea/
